@@ -84,6 +84,9 @@ jobs:
             exit 1
           fi
 
+      - name: Generate CITATION.cff from template and metadata
+        run: .github/scripts/generate-citation.sh
+
       - name: Write record_id file with RECORD_ID
         run: |
           echo "${{ env.DEPOSIT_ID }}" > "${{ env.FILE }}"
@@ -92,6 +95,6 @@ jobs:
         run: |
           git config --global user.email "actions@github.com"
           git config --global user.name "GitHub Actions"
-          git add "${{ env.FILE }}"
+          git add "${{ env.FILE }}" CITATION.cff
           git commit -m "Add ${{ env.FILE }} with deposition ID"
           git push origin HEAD:${GITHUB_REF#refs/heads/}

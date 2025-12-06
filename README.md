@@ -18,9 +18,22 @@ Citation contexts are claffified from several perspectives: ([hernandez-alvarezC
 The optimal context window to infer is three sentences including the sentence that the citation occur. 
 ([RitchieEtAl_ComparingCitationContexts_2008](https://doi.org/10.1145/1458082.1458113), [hernandez-alvarezCitationFunctionPolarity2017](https://doi.org/10.1017/S1351324916000346))
 
+Citation Intent Classification ([Cohan et al., 2019](zotero://select/library/items/GV7D35NG)) (used by  ([Kinney et al., 2025](zotero://select/library/items/KPV7P5BC)))
+
+context, sentiment, recommendation, substantive citations detection
+([Kong et al., 2024](zotero://select/library/items/3K54GEP9)) ([Hernández-Alvarez and Gomez, 2016](zotero://select/library/items/QYPXN9B8)) ([Hernández-Alvarez et al., 2017](zotero://select/library/items/VB3E7IJJ)) ([Zhang et al., 2024](zotero://select/library/items/HV9M3HZ5)) ([Hoppe et al., 2023](zotero://select/library/items/IWHYJD5Y))
+
+
+## knowledge dissemination
+
+forgotten knowledge, memory theory, information elicitation without verification, social systems citation theory
+
+([Vincenot, 2018](zotero://select/library/items/I6KRQUIK))([Singh et al.](zotero://select/library/items/WMF93TMI)) ([Bao and Teplitskiy, 2024](zotero://select/library/items/QXGFDUZF)) ([Chen et al., 2023](zotero://select/library/items/SRMUMPA7))([Tahamtan and Bornmann, 2022](zotero://select/library/items/PA3IVSLX))
+
 ## Dataset
 machine aided
 - SCITE: [Nicholson_SCITESmartCitation_2021](https://doi.org/10.1162/qss_a_00146)
+- S2ORC: [LoEtAl_S2ORCSemanticScholar_2020](https://doi.org/10.1038/s41597-020-00619-9)
 
 # Contribution statement
 This is a part of the series of co-authored scoping review in GIANT, a research project that aims to develop a new approach to disseminate scientific knowledge. The goal is to create a platform that allows researchers to share their work in a more efficient and effective way. 
@@ -28,19 +41,7 @@ This is a part of the series of co-authored scoping review in GIANT, a research 
 The project leverages one of the most widely used reference management tools Zotero, and integrates doi to provide a co-authored scoping review interface. The reviews cites a lot of literature as a typical literature review does, but the interesting thing is that the review itself immediately obtain DOI so that other literature or scoping reviews can cite them. The reviews structure itself into hierarchical, yet interlaced knowledge of science.
 
 # Citation
-The above DOI corresponds to one of the versioned release as [published to Zenodo](https://zenodo.org/records/15497889), where you will find all earlier releases. To cite `citation-context` independent of version, use https://doi.org/10.5281/zenodo.15497889, which will always redirect to the latest release.
-```bibtex
-@misc{doi:10.5281/zenodo.15497889,
-  author       = {Chiaki Miura},
-  title        = {citation-context},
-  month        = may,
-  year         = 2025,
-  publisher    = {Zenodo},
-  version      = {v0.1.0},
-  doi          = {10.5281/zenodo.15497889},
-  url          = {https://doi.org/10.5281/zenodo.15497889}
-}
-```
+To cite this work, refer to Zenodo's "Citation" or GitHub's "Cite this repository" under the "About" section of the repository.
 
 # Acknowledgement
 The project is supported by ACT-X  Japan Science and Technology Agency, Grant Number JPMJAX24CP, Japan
